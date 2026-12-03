@@ -18,12 +18,6 @@ void balanced_sum() {
     (void)balanced;
 }
 
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -31,15 +25,18 @@ void sum_squares() {
 }
 
 extern "C" int cobalt_hollow();
-extern "C" void ivory_ember();
-extern "C" void frost_hollow();
+extern "C" void gentle_canyon();
+extern "C" void lucid_boulder();
+extern "C" void gentle_cove();
+extern "C" void radiant_haven();
 
 int main() {
     center_digit();
     balanced_sum();
-    min_of_two();
     sum_squares();
-    ivory_ember();
-    frost_hollow();
+    gentle_canyon();
+    lucid_boulder();
+    gentle_cove();
+    radiant_haven();
     return cobalt_hollow();
 }
